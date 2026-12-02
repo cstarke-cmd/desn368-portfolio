@@ -34,6 +34,10 @@ body {
     font-size: 18px;
 }
 
+label{
+    display: block;
+    margin-bottom: 0.25rem;
+}
 input {
     font-family: handjet, system-ui;
     font-weight: 500;
