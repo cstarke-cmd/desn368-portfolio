@@ -6,6 +6,7 @@
   */
   --bg: #CA0C35;
   --txt: #30030D;
+  
   --txtarea: #076006;
   --accent: #71F76E;
 }
@@ -31,7 +32,7 @@ body {
     background: var(--bg);
     color: var(--txt);
     font-family: cute font, sans-serif;
-    font-size: 18px;
+    font-size: 20px;
 }
 
 label, textarea, button {
