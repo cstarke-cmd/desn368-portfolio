@@ -13,8 +13,9 @@ form {
 }
 
 h1 {
-    font-family: badeen display;
+    font-family: badeen display, system-ui;
     color: var(--accent);
+    font-size: 2rem;
 }
 
 body {
