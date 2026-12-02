@@ -8,11 +8,45 @@
     box-sizing: border-box;
 }
 
+/*
 
-.maven-pro-<uniquifier> {
+fonts and aesthetic groupings
+
+.maven-pro {
   font-family: "Maven Pro", sans-serif;
   font-optical-sizing: auto;
   font-weight: <weight>;
+  font-style: normal;
+}
+
+jazz-tek
+
+.badeen-display-regular {
+  font-family: "Badeen Display", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+.taprom-regular {
+  font-family: "Taprom", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+.gajraj-one-regular {
+  font-family: "Gajraj One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.chathura-regular {
+  font-family: "Chathura", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+messy-fun
+
+.palette-mosaic-regular {
+  font-family: "Palette Mosaic", system-ui;
+  font-weight: 400;
   font-style: normal;
 }
 .rock-3d-regular {
@@ -20,8 +54,8 @@
   font-weight: 400;
   font-style: normal;
 }
-.palette-mosaic-regular {
-  font-family: "Palette Mosaic", system-ui;
+.stylish-regular {
+  font-family: "Stylish", sans-serif;
   font-weight: 400;
   font-style: normal;
 }
@@ -30,17 +64,20 @@
   font-weight: 400;
   font-style: normal;
 }
-.badeen-display-regular {
-  font-family: "Badeen Display", system-ui;
+
+pop-retro
+
+.cherry-bomb-one-regular {
+  font-family: "Cherry Bomb One", system-ui;
   font-weight: 400;
   font-style: normal;
 }
-.blaka-hollow-regular {
-  font-family: "Blaka Hollow", system-ui;
+.cute-font-regular {
+  font-family: "Cute Font", sans-serif;
   font-weight: 400;
   font-style: normal;
 }
-.bitcount-<uniquifier> {
+.bitcount {
   font-family: "Bitcount", system-ui;
   font-optical-sizing: auto;
   font-weight: <weight>;
@@ -51,18 +88,30 @@
     "ELSH" 0,
     "ELXP" 0;
 }
-.taprom-regular {
-  font-family: "Taprom", system-ui;
-  font-weight: 400;
+.handjet {
+  font-family: "Handjet", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
   font-style: normal;
+  font-variation-settings:
+    "ELGR" 1,
+    "ELSH" 2;
 }
+
+seasoning
+
 .six-caps-regular {
   font-family: "Six Caps", sans-serif;
   font-weight: 400;
   font-style: normal;
 }
-.cherry-bomb-one-regular {
-  font-family: "Cherry Bomb One", system-ui;
+.bahiana-regular {
+  font-family: "Bahiana", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.stick-regular {
+  font-family: "Stick", sans-serif;
   font-weight: 400;
   font-style: normal;
 }
@@ -72,7 +121,7 @@
   font-style: normal;
 }
 
-
+*/
 body {
     margin: 0;
     padding: 2rem 1rem;
