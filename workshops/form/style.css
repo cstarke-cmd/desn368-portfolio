@@ -6,7 +6,7 @@
   */
   --bg: #CA0C35;
   --txt: #30030D;
-  
+  --body: #ffffff;
   --txtarea: #076006;
   --accent: #71F76E;
 }
@@ -30,7 +30,7 @@ body {
     margin: 0;
     padding: 2rem 1rem;
     background: var(--bg);
-    color: var(--txt);
+    color: var(--body);
     font-family: cute font, sans-serif;
     font-size: 20px;
 }
