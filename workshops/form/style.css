@@ -40,6 +40,7 @@ input {
     font-style: normal;
     color: var(--txtarea);
     background: var(--accent);
+    background: linear-gradient(to bottom, var(--accent), var(--txtarea));
 }
 textarea {
     font-family: handjet, system-ui;
