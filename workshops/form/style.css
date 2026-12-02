@@ -89,7 +89,8 @@ textarea {
     color: var(--txtarea);
     background: linear-gradient(to top, var(--accent) 90%, var(--txtarea) 100%);
 }
-textarea:webkit-autofill,
+
+textarea:-webkit-autofill,
 input,
 input:focus,
 input:valid,
@@ -97,9 +98,10 @@ textarea,
 textarea:focus,
 select,
 select:focus {
-  background: linear-gradient(to top, var(--accent) 90%, var(--txtarea) 100%) inset;
+  background: linear-gradient(to top, var(--accent) 90%, var(--txtarea) 100%);
   /*could this just be inherited? too?*/
 }
+
 button {
     font: inherit;
     color: var(--bg);
