@@ -15,7 +15,8 @@ form {
 h1 {
     font-family: badeen display, system-ui;
     color: var(--accent);
-    font-size: 4rem;
+    font-weight: 400;
+    font-size: 6rem;
 }
 
 
