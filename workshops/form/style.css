@@ -41,6 +41,13 @@ input {
     color: var(--txtarea);
     background: var(--accent);
 }
+textarea {
+    font-family: handjet, system-ui;
+    font-weight: 500;
+    font-style: normal;
+    color: var(--txtarea);
+    background: var(--accent);
+}
 
 /*
 
