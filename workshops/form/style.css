@@ -22,6 +22,7 @@ form {
 h1 {
     font-family: badeen display, system-ui;
     color: var(--txt);
+    margin-top: -2rem;
     font-weight: 400;
     font-size: 5rem;
 }
@@ -49,6 +50,7 @@ input, textarea {
     */
 }
 input:focus-visible, textarea:focus-visible, button:focus-visible {
+    /*googled how to make focus only show up when using the keyboard, would love further explanation/material on this topic!*/
     outline: 3px solid var(--accent);
     outline-offset: 2px;
 }
