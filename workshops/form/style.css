@@ -46,6 +46,10 @@ input, textarea {
     color: var(--text);
     */
 }
+input:focus, textarea:focus, button:focus {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
 
 label{
     display: block;
