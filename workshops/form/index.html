@@ -3,9 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Badeen+Display&family=Bahiana&family=Bitcount:wght@100..900&family=Chathura:wght@100;300;400;700;800&family=Cherry+Bomb+One&family=Chokokutai&family=Cute+Font&family=Gajraj+One&family=Handjet:wght,ELSH@100..900,2&family=Libre+Barcode+128+Text&family=Maven+Pro:wght@400..900&family=Palette+Mosaic&family=Rock+3D&family=Six+Caps&family=Stick&family=Stylish&family=Taprom&display=swap" rel="stylesheet">
+
+    <title>Contact Form</title>
 </head>
 <body>
-    
+    <main>
+        <h1>Say hi!</h1>
+
+        <form action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="b74fb21b-9d39-43f5-9c28-233ddcf5c2c4">
+        <input type="hidden" name="redirect" value="https://github.com/cstarke-cmd/desn368-portfolio/blob/3760eb3b2b10dc0b069c3e8f4edee131138ff55d/workshops/form/index.html">
+        <input type="checkbox" name="botcheck" style="display: none;">
+
+            <p>
+              <label for="name">Your name</label>
+              <input type="text" id="name" name="name" required>
+            </p>
+            <p>
+              <label for="email">Your email</label>
+              <input type="email" id="email" name="email" required>
+            </p>
+            <p>
+                <label for="message">What do you need made?</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </p>
+            <p>
+                <button type="submit">Send!</button>
+            </p>
+        </form>
+    </main>
 </body>
 </html>
