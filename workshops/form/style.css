@@ -70,7 +70,7 @@ input {
     background: linear-gradient(to top, var(--accent) 60%, var(--txtarea) 100%);
 }
 input: -webkit-autofill {
-  -webkit-box-shadow: 0 0 0 100px linear-gradient(to top, var(--accent) 60%, var(--txtarea) 100%) inset;
+  -webkit-box-shadow: linear-gradient(to top, var(--accent) 60%, var(--txtarea) 100%) inset;
 }
 
 textarea {
