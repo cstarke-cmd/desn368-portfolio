@@ -1,3 +1,9 @@
-.root {
-    
+:root {
+--bg: #FF5C00;
+--text: #272727;
+--accent: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
 }
