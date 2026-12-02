@@ -47,7 +47,7 @@ input, textarea {
     color: var(--text);
     */
 }
-input:focus, textarea:focus, button:focus {
+input:focus-visible, textarea:focus-visible, button:focus-visible {
   outline: 3px solid var(--accent);
   outline-offset: 2px;
 }
@@ -71,6 +71,10 @@ textarea {
     background: linear-gradient(to top, var(--accent) 90%, var(--txtarea) 100%);
 }
 
+button {
+  font: inherit;
+
+}
 /*
 
 fonts and aesthetic groupings
@@ -82,7 +86,7 @@ fonts and aesthetic groupings
   font-style: normal;
 }
 
-jazz-tek
+retro-jazz-tek
 
 .badeen-display-regular {
   font-family: "Badeen Display", system-ui;
