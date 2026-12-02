@@ -8,6 +8,15 @@
     box-sizing: border-box;
 }
 
+form {
+    max-width: 32rem;
+}
+
+h1 {
+    font-family: badeen
+    color: var(--accent);
+}
+
 body {
     margin: 0;
     padding: 2rem 1rem;
@@ -17,9 +26,7 @@ body {
     font-size: 18px;
 }
 
-form {
-    max-width: 32rem;
-}
+
 
 /*
 
