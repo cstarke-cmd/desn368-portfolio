@@ -39,7 +39,6 @@ input {
     font-weight: 500;
     font-style: normal;
     color: var(--txtarea);
-    background: var(--accent);
     background: linear-gradient(to top, var(--accent) 60%, var(--txtarea) 100%);
 }
 textarea {
@@ -47,7 +46,7 @@ textarea {
     font-weight: 500;
     font-style: normal;
     color: var(--txtarea);
-    background: var(--accent);
+    background: linear-gradient(to top, var(--accent) 60%, var(--txtarea) 100%);
 }
 
 /*
