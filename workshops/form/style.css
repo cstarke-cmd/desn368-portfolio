@@ -1,7 +1,13 @@
 :root {
+  /*
 --bg: #FF5C00;
 --text: #272727;
 --accent: #FFFFFF;
+  */
+  --bg: #CA0C35;
+  --text: #272727;
+  --txtarea: #076006;
+  --accent: 
 }
 
 * {
