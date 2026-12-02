@@ -15,7 +15,12 @@
 <body>
     <main>
         <h1>Say hi!</h1>
-        <form>
+        
+        <form action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="b74fb21b-9d39-43f5-9c28-233ddcf5c2c4">
+        <input type="hidden" name="redirect" value="/workspaces/desn368-portfolio/workshops/form/index.html">
+        <input type="checkbox" name="botcheck" style="display: none;">
+
             <p>
               <label for="name">Your name</label>
               <input type="text" id="name" name="name" required>
