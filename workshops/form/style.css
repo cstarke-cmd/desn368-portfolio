@@ -19,7 +19,6 @@ h1 {
     font-size: 5rem;
 }
 
-
 body {
     margin: 0;
     padding: 2rem 1rem;
@@ -29,7 +28,12 @@ body {
     font-size: 18px;
 }
 
+input {
+    font-family: handjet, system-ui;
+    font-weight: 400;
+    font-style: normal;
 
+}
 
 /*
 
