@@ -41,7 +41,7 @@ body {
 }
 body {
     z-index: 1;
-    position: relative;
+    position: absolute;
 }
 /*
 label, textarea, button {
