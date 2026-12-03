@@ -123,13 +123,12 @@ button:hover {
 
 .backrgound-image {
   background-image: url("/images/face1.svg");
-  background-size: 100%;
+  background-size: 75%;
   background-position: center, right;
   background-repeat: no-repeat;
   z-index: -1;
   position: relative;
- 
-  width: 100%;
+ width: 75%;
   outline: 2px solid var(--txt);
 }
 /*
