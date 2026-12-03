@@ -35,6 +35,7 @@ body {
     background-repeat: no-repeat;
     background-size: 50%;
     background-position: center right;
+    background-attachment: fixed;
     background-color: var(--bg);
     color: var(--body);
     font-family: cute font, sans-serif;
