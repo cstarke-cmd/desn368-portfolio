@@ -126,10 +126,11 @@ button:hover {
   background-size: 100%;
   background-position: center, right;
   background-repeat: no-repeat;
-  z-index: 5;
+  z-index: -1;
   position: relative;
  
   width: 100%;
+  outline: 2px solid var(--txt);
 }
 /*
 fonts and aesthetic groupings
