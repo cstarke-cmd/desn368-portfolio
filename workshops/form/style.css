@@ -15,10 +15,11 @@
     box-sizing: border-box;
 }
 main{
-  outline: 2px solid var(--txt);
+  
 }
 form {
     max-width: 32rem;
+    outline: 2px solid var(--txt);
 }
 
 h1 {
