@@ -40,7 +40,7 @@ body {
     font-size: 2rem;
 }
 body {
-    position: absolute;
+    position: relative;
 }
 /*
 label, textarea, button {
@@ -126,7 +126,7 @@ button:hover {
   background-size: 75%;
   background-repeat: no-repeat;
   z-index: -2;
-  position: relative;
+  position: absolute;
   background-position: center;
   left: 32rem;
   width: 75%;
