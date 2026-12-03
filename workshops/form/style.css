@@ -40,7 +40,6 @@ body {
     font-size: 2rem;
 }
 body {
-    z-index: 1;
     position: absolute;
 }
 /*
@@ -126,8 +125,8 @@ button:hover {
   background-image: url("/images/face1.svg");
   background-size: 75%;
   background-repeat: no-repeat;
-  z-index: -5;
-  position: absolute;
+  z-index: -2;
+  position: relative;
   background-position: center;
   left: 32rem;
   width: 75%;
