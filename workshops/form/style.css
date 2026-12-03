@@ -114,8 +114,9 @@ button:hover {
     color: var(--bg);
     background: var(--txt);
 }
-/*
+.backrgound-image {
 
+/*
 fonts and aesthetic groupings
 
 .maven-pro {
@@ -228,3 +229,8 @@ seasoning
 }
 
 */
+.backrgound-image {
+  background-image: url('images/face1.svg');
+  background-size: cover;
+  background-position: center;
+}
