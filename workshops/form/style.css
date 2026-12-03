@@ -122,7 +122,7 @@ button:hover {
 }
 
 .backrgound-image {
-  background-image: url("/workspaces/desn368-portfolio/images/face1.svg");
+  background-image: url(../images/face1.svg);
   background-size: 100%;
   background-position: center, right;
   background-repeat: no-repeat;
