@@ -22,7 +22,7 @@ form {
 h1 {
     font-family: badeen display, system-ui;
     color: var(--txt);
-    margin-top: -1.5rem;
+    
     margin-bottom: -2rem;
     font-weight: 400;
     font-size: 5rem;
@@ -30,7 +30,7 @@ h1 {
 
 body {
     margin: 0;
-    padding: 2rem 1rem;
+    padding: .5rem 1rem;
     background: var(--bg);
     color: var(--body);
     font-family: cute font, sans-serif;
