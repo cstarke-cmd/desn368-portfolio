@@ -132,6 +132,7 @@ button:hover {
   z-index: -1;
   position: absolute;
   width: 75%;
+  height: auto;
   outline: 2px solid var(--txt);
 }
 /*
