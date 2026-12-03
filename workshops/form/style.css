@@ -126,7 +126,7 @@ button:hover {
   background-size: 75%;
   background-repeat: no-repeat;
   z-index: -2;
-  position: absolute;
+  position: fixed;
   background-position: center;
   left: 32rem;
   width: 75%;
