@@ -34,6 +34,7 @@ body {
     /*
     background: var(--bg);
     */
+    background: transparent;
     color: var(--body);
     font-family: cute font, sans-serif;
     font-size: 2rem;
