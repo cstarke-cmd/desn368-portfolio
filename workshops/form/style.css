@@ -40,7 +40,8 @@ body {
     font-size: 2rem;
 }
 body {
-
+    z-index: 1;
+    position: relative;
 }
 /*
 label, textarea, button {
