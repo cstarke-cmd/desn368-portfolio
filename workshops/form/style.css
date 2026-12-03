@@ -36,7 +36,9 @@ body {
     margin: 0;
     padding: .5rem 1rem;
     background-image: url("/images/face1.svg");
-    background: var(--bg);
+    background-size: 75%;
+    background-position: center right;
+    background-color: var(--bg);
     color: var(--body);
     font-family: cute font, sans-serif;
     font-size: 2rem;
