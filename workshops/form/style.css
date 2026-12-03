@@ -20,6 +20,7 @@ main{
 form {
     max-width: 32rem;
     outline: 2px solid var(--txt);
+    margin-left: -32rem;
 }
 
 h1 {
