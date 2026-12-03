@@ -230,7 +230,7 @@ seasoning
 
 */
 .backrgound-image {
-  background-image: url('images/face1.svg');
+  background-image: url('../images/face1.svg');
   background-size: cover;
   background-position: center;
 }
