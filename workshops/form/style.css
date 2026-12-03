@@ -33,7 +33,7 @@ body {
     padding: .5rem 1rem;
     background-image: url("/images/face1.svg");
     background-repeat: no-repeat;
-    background-size: 65%;
+    background-size: 60%;
     background-position: center right;
     background-attachment: fixed;
     background-color: var(--bg);
