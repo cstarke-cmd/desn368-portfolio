@@ -28,7 +28,7 @@ h1 {
     font-size: 5rem;
 }
 
-body#1 {
+body#hi {
     margin: 0;
     padding: .5rem 1rem;
     background-image: url("/images/face.svg");
@@ -41,7 +41,7 @@ body#1 {
     font-family: cute font, sans-serif;
     font-size: 2rem;
 }
-body#2 {
+body#thanks {
     margin: 0;
     padding: .5rem 1rem;
     background-image: url("/images/facethanks.svg");
