@@ -129,8 +129,8 @@ button:hover {
   background-position: center, right;
   background-repeat: no-repeat;
   z-index: -1;
-  position: relative;
- width: 75%;
+  position: absolute;
+  width: 75%;
   outline: 2px solid var(--txt);
 }
 /*
