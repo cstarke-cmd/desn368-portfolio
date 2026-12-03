@@ -31,7 +31,9 @@ h1 {
 body {
     margin: 0;
     padding: .5rem 1rem;
+    /*
     background: var(--bg);
+    */
     color: var(--body);
     font-family: cute font, sans-serif;
     font-size: 2rem;
