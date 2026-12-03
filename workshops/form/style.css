@@ -116,9 +116,9 @@ button:hover {
 }
 
 .backrgound-image {
-  background-image: url('../images/face1.svg');
-  background-size: cover;
-  background-position: center;
+  background-image: url("/workspaces/desn368-portfolio/images/face1.svg");
+  background-size: 100%;
+  background-position: center, right;
 }
 /*
 fonts and aesthetic groupings
