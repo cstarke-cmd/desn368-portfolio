@@ -125,12 +125,13 @@ button:hover {
   background-image: url("/images/face1.svg");
   background-size: 75%;
   background-repeat: no-repeat;
-  z-index: -1;
+  z-index: -5;
   position: relative;
-  background-position: center right;
+  background-position: center;
+  left: 32rem;
   width: 75%;
   height: auto;
-  outline: 2px solid var(--txt);
+  outline: 2px solid var(--accent);
 }
 /*
 fonts and aesthetic groupings
