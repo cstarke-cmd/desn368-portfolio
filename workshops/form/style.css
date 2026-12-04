@@ -37,7 +37,7 @@ h1 {
 }
 
 body#hi {
-    margin: 1rem;
+    margin: 0;
     padding: .5rem 1rem;
     background-image: url("/images/face.svg");
     background-repeat: no-repeat;
