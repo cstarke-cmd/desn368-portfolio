@@ -22,8 +22,8 @@ form {
 h1 {
     font-family: badeen display, system-ui;
     color: var(--bg);
-    padding-top: -.75rem;
-    padding-bottom: -2rem;
+    margin-top: -.75rem;
+    margin-bottom: -2rem;
     background-color: var(--txt);
     padding-left: -.5rem;
     margin-right: 30%;
