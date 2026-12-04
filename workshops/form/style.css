@@ -24,6 +24,7 @@ h1 {
     font-family: badeen display, system-ui;
     background-color: var(--txt);
     color: var(--bg);
+    padding-bottom: -2rem;
     margin-top: -.75rem;
     margin-bottom: -2rem;
     font-weight: 400;
