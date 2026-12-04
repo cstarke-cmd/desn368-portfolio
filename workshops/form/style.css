@@ -138,6 +138,7 @@ button {
     background: var(--body);
     border: 2px solid var(--txt);
     border-radius: 5px;
+    margin-top: -.5rem;
 }
 button:hover {
     color: var(--bg);
