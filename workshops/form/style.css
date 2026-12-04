@@ -17,6 +17,7 @@
 
 form {
     max-width: 32rem;
+
 }
 
 h1 {
@@ -36,7 +37,7 @@ h1 {
 }
 
 body#hi {
-    margin: 0;
+    margin: 1rem;
     padding: .5rem 1rem;
     background-image: url("/images/face.svg");
     background-repeat: no-repeat;
