@@ -25,7 +25,6 @@ br {
 h1 {
     font-family: badeen display, system-ui;
     color: var(--bg);
-    margin-top: -.5;
     margin-bottom: 2rem;
     margin-left: -1rem;
     background-color: var(--txt);
