@@ -36,6 +36,7 @@ h1::before {
     position: absolute;
     background-color: var(--txt);
     width: 20 rem;
+    right: -20r3m;
     border: 2px solid white;
 }
 body#hi {
