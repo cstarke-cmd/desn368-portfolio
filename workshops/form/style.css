@@ -24,6 +24,7 @@ h1 {
     color: var(--bg);
     margin-top: -.75rem;
     margin-bottom: -2rem;
+    background-color: var(--txt);
     margin-left: -.5 rem;
     font-weight: 400;
     font-size: 5rem;
