@@ -35,7 +35,8 @@ h1::before {
     content: "Say hi!";
     position: absolute;
     background-color: var(--txt);
-    height: auto;
+    margin-top: -.75rem;
+    margin-bottom: -2rem;
     border: 2px solid white;
 }
 body#hi {
