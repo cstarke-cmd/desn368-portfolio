@@ -29,12 +29,14 @@ h1 {
     position: realtive;
     z-index: 1;
     display: inline-block;
+    border: 4px solid black;
 }
 h1::before {
     content: "Say hi!";
     position: absolute;
     background-color: var(--txt);
     height: 5rem;
+    border: 2px solid white;
 }
 body#hi {
     margin: 0;
