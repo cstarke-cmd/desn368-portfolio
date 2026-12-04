@@ -19,7 +19,9 @@ form {
     max-width: 32rem;
 
 }
-
+br {
+  height: 1.5rem;
+}
 h1 {
     font-family: badeen display, system-ui;
     color: var(--bg);
