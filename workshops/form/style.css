@@ -22,14 +22,14 @@ form {
 h1 {
     font-family: badeen display, system-ui;
     color: var(--bg);
-    margin-top: -2rem;
+    margin-top: -1.8rem;
     margin-bottom: 2rem;
     margin-left: -1rem;
     background-color: var(--txt);
     background-size: 5rem;
     padding-top: -1rem;
     padding-left: 1rem;
-    line-height: 5rem;
+    line-height: 4.5rem;
     margin-right: 30%;
     font-weight: 400;
     font-size: 5rem;
