@@ -22,7 +22,7 @@ form {
 h1 {
     font-family: badeen display, system-ui;
     color: var(--bg);
-    margin-top: 1rem;
+    
     margin-bottom: 2rem;
     margin-left: -1rem;
     background-color: var(--txt);
@@ -37,7 +37,7 @@ h1 {
 
 body#hi {
     margin: 0;
-    padding: .5rem 1rem;
+    padding: 1rem 1rem;
     background-image: url("/images/face.svg");
     background-repeat: no-repeat;
     background-size: 60%;
