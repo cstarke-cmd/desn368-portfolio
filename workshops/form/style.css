@@ -20,6 +20,7 @@ form {
 }
 
 h1 {
+    position: absolute;
     font-family: badeen display, system-ui;
     color: var(--bg);
     margin-top: -1.8rem;
