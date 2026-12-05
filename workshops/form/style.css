@@ -102,17 +102,6 @@ input {
     color: var(--txtarea);
     background: linear-gradient(to top, var(--accent) 60%, var(--txtarea) 100%);
 }
-input:-webkit-autofill,
-input,
-input:focus,
-input:valid,
-textarea,
-textarea:focus,
-select,
-select:focus {
-  background: linear-gradient(to top, var(--accent) 60%, var(--txtarea) 100%);
-  /*could this just be inherited?*/
-}
 
 textarea {
     font-family: handjet, system-ui;
