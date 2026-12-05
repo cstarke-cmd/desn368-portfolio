@@ -59,7 +59,7 @@ body#thanks {
     background-image: url("/images/facethanks.svg");
     background-repeat: no-repeat;
     background-size: 60%;
-    background-position: 110% 50%;
+    background-position: 105% 50%;
     background-attachment: fixed;
     background-color: var(--bg);
     color: var(--body);
