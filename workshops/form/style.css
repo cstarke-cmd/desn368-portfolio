@@ -66,6 +66,9 @@ body#thanks {
     font-family: cute font, sans-serif;
     font-size: 2rem;
 }
+p {
+  position:relative;
+}
 
 /*
 label, textarea, button {
