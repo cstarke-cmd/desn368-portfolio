@@ -126,6 +126,7 @@ select:focus {
 }
 
 button {
+  position: absolute;
     font: inherit;
     color: var(--bg);
     background: var(--body);
