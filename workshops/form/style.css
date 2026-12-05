@@ -29,7 +29,6 @@ h1 {
     margin-left: -1rem;
     background-color: var(--txt);
     text-box: trim-both cap-alphabetic;
-    padding-top: -3rem;
     padding-left: 1rem;
     line-height: 4.5rem;
     margin-right: 30%;
