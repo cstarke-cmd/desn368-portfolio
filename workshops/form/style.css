@@ -59,7 +59,7 @@ body#thanks {
     background-image: url("/images/facethanks.svg");
     background-repeat: no-repeat;
     background-size: 60%;
-    background-position: center right;
+    background-position: 110% 50%;
     background-attachment: fixed;
     background-color: var(--bg);
     color: var(--body);
@@ -86,7 +86,6 @@ input, textarea {
 }
 
 input:focus-visible, textarea:focus-visible, button:focus-visible {
-    /*googled how to make focus only show up when using the keyboard, would love further explanation/material on this topic!*/
     outline: 3px solid var(--accent);
     outline-offset: 2px;
 }
@@ -109,6 +108,18 @@ textarea {
     font-style: normal;
     color: var(--txtarea);
     background: linear-gradient(to top, var(--accent) 90%, var(--txtarea) 100%);
+}
+
+textarea:-webkit-autofill,
+input,
+input:focus,
+input:valid,
+textarea,
+textarea:focus,
+select,
+select:focus {
+  background: linear-gradient(to top, var(--accent) 90%, var(--txtarea) 100%);
+  /*could this just be inherited? too?*/
 }
 
 button {
