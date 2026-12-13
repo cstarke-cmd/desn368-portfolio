@@ -58,6 +58,7 @@ h1 {
  }
 h2 {
     position: absolute;
+    top: 10rem;
     z-index: 1;
     padding-top: .4rem;
     margin-top: 0;
