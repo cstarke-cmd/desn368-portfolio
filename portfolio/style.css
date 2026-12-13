@@ -113,7 +113,7 @@ body {
 
 .text h2 {
     position: relative;
-    left: 50% global;
+    left: 50%;
     transform: translateX(-50%);
     flex-wrap: nowrap;
     justify-content: center;
@@ -137,7 +137,7 @@ h3 {
     font-size: 1rem;
     line-height: .62rem;
     padding-top: .5rem;
-    padding-left: .5rem;
+    padding-left: .5rem
     margin-top: 0;
     margin-bottom: 0;
     background: var(--hdr);
