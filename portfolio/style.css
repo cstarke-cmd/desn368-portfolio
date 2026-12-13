@@ -98,6 +98,7 @@ body {
     margin: 0;
     padding: 0;
     color: var(--body);
+    background-color: var(--bg);
 }
 .text {
     
