@@ -70,7 +70,7 @@ h2 {
     display: flex;
     margin-top: 10rem;
     z-index: 1;
-    padding-top: .4rem;
+    padding-top: .3rem;
     margin-top: 0;
     line-height: .69;
     color: var(--bg);
