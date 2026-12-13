@@ -33,7 +33,9 @@
     max-width: 619px;
     max-height: auto;
 }
-
+#header {
+    outline: 3px solid var(--hdr);
+}
 h1 {
     margin-top: 0;
     margin-bottom: 0;
@@ -42,7 +44,7 @@ h1 {
     color: var(--hdr);
     font-size: 10rem;
     text-align: center;
-    outline: 3px solid var(--hdr);
+    
  }
 h2 {
     margin-top: 0;
@@ -51,6 +53,7 @@ h2 {
     background: var(--hdr);
     font-family: 'Krona One', sans-serif;
     font-size: 4.5rem;
+    text-align: center;
 }
 body {
     font-family: 'Cute Font', sans-serif;
