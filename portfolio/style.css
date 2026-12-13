@@ -160,7 +160,7 @@ h3 {
     width: 414px;
     display: block;
     position: absolute;
-    
+    padding-left: 277px;
     bottom: 0%;
     left: 0%;
 }
@@ -168,6 +168,7 @@ h3 {
     width: 251px;
     display: block;
     position: absolute;
+    padding-left: 277px;
     bottom: 0%;
     left: 0%;
 }
