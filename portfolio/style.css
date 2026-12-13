@@ -154,6 +154,9 @@ h3 {
     
     width: 698px;
 }
+.subsecl img, .subsecs img {
+    width: 260px;
+    height: auto;
 .subsecs {
     
     width: 534px;
