@@ -21,6 +21,10 @@
     max-width: 291px;
     max-height: auto;
 }
+#hero .crest {
+    max-width: 619px;
+    max-height: auto;
+}
 
 body {
     background: var(--bg);
