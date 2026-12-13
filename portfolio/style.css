@@ -64,11 +64,11 @@ h2 {
     position: absolute;
     left: 50%;
     transform: translateX(-50%);
-    white-space: nowrap;
+    flex-wrap: nowrap;
     align-content: center;
     display: flex;
     margin-top: 10rem;
-    width: 100%;
+    width: max-content;
     z-index: 1;
     padding-top: .4rem;
     margin-top: 0;
