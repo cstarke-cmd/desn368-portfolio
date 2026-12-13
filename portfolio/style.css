@@ -37,10 +37,10 @@
     display: block;
     justify-content: center;
     outline: 3px solid var(--hdr);
-    padding-left: 14px;
-    padding-right: 14px;
-    margin-left: 0px;
-    margin-right: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    margin-left: 14px;
+    margin-right: 14px;
     
 }
 h1 {
