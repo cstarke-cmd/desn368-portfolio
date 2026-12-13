@@ -42,8 +42,11 @@
     padding-right: 0px;
     margin-left: 14px;
     margin-right: 14px;
-    
+    background: url('portfolio/images/portpic.png') no-repeat;
+    background-size: cover;
+    background-position: center;
 }
+
 h1 {
     position: relative;
     justify-content: center;
