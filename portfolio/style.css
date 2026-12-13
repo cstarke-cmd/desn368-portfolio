@@ -10,7 +10,7 @@
 #hero {
     display: flex;
     flex-wrap: nowrap;
-    flex-direction: column;
+    flex-direction: row;
     gap: 28px;
     justify-content: space-evenly;
     align-items: center;
