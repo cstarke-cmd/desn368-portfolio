@@ -196,4 +196,5 @@ body {
 .container {
     display: flex;
     flex: 0;
+    width: 100%;
 }
