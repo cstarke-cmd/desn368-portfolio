@@ -104,6 +104,10 @@ body {
 .text {
     width: 949px;
     height: 602px;
+    display: block;
+    justify-content: center;
+    border: 3px solid var(--hdr);
+    border-bottom-right-radius: 424px;
 }
 
 .text h2 {
@@ -124,10 +128,7 @@ body {
     font-family: 'Krona One', sans-serif;
     font-size: 4.5rem;
     margin-top: 3px;
-    display: block;
-    justify-content: center;
-    border: 3px solid var(--hdr);
-    border-bottom-right-radius: 424px;
+    
 }
 
 .sidebar ul {
