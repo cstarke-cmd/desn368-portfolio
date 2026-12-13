@@ -101,7 +101,7 @@ body {
     color: var(--body);
 }
 .text {
-    position: absolute;
+    
     width: 949px;
     height: 602px;
     margin-top: 1.5rem;
