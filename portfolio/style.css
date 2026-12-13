@@ -218,5 +218,5 @@ h3 {
 .container {
     display: flex;
     flex: 0;
-    padding-right: 15px;
+    padding-right: -15px;
 }
