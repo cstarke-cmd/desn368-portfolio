@@ -36,6 +36,7 @@
 
 h1 {
     margin-top: 0;
+    line-height: .5;
     font-family: 'Gajraj One', sans-serif;
     color: var(--hdr);
     font-size: 10rem;
