@@ -45,6 +45,7 @@
    
 }
 #header {
+    margin-top: 10rem;
     background: url('images/portpic.png') no-repeat;
     background-size: cover;
     background-position: center;
