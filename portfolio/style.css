@@ -82,7 +82,7 @@ h2 {
 }
 
 #porttxt {
-    margin-top: 0px;
+    margin-top: -1rem;
     background: url('images/portpic.png') no-repeat;
     background-size: cover;
     background-position: center;
