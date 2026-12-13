@@ -145,11 +145,13 @@ h3 {
     color: var(--bg);
 }
 .subsecl, .subsecs {
-    display: flex;
     margin-top: .4rem;
     height: 176px;
     border: 3px solid var(--hdr);
     border-bottom-right-radius: 7px;
+}
+.subsecl, .subsecs img {
+    margin-bottom: -3px;
 }
 .subsecl{
     
