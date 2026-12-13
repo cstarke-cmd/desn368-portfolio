@@ -105,6 +105,7 @@ body {
     width: 949px;
     height: 602px;
     margin-top: 1.5rem;
+    margin-right: -15px;
     display: block;
     align-items: flex-end;
     border: 3px solid var(--hdr);
