@@ -68,6 +68,7 @@ h2 {
     align-content: center;
     display: flex;
     margin-top: 10rem;
+    width: max-content;
     z-index: 1;
     padding-top: .4rem;
     margin-top: 0;
