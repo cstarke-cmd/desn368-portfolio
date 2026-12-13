@@ -16,7 +16,7 @@
     flex-wrap: nowrap;
     flex-direction: row;
     gap: 14px;
-    margin-top: -5px;
+    margin-top: -14px;
     justify-content: space-evenly;
     align-items: center;
     height: 100vh;
@@ -29,7 +29,7 @@
     max-height: auto;
 }
 #hero .crest {
-    
+
     max-width: 619px;
     max-height: auto;
 }
