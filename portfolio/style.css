@@ -35,10 +35,12 @@
 }
 #header {
     display: block;
+    align-items: center;
     outline: 3px solid var(--hdr);
-    width: 100%;
+    width: 
     padding-left: 14px;
     padding-right: 14px;
+    
 }
 h1 {
     position: relative;
@@ -62,7 +64,7 @@ h2 {
     background-clip: content-box;
     display: flex;
     justify-content: center;
-    width: 100vw;
+
     margin-top: 10rem;
     z-index: 1;
     padding-top: .4rem;
