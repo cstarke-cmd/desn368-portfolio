@@ -34,11 +34,9 @@
     max-height: auto;
 }
 #header {
-    display: flex;
     display: block;
     justify-content: center;
     outline: 3px solid var(--hdr);
-    width: 100px;
     padding-left: 14px;
     padding-right: 14px;
     
@@ -63,10 +61,8 @@ h1 {
 h2 {
     position: absolute;
     justify-content: center;
-    background-clip: content-box;
     display: flex;
     justify-content: center;
-
     margin-top: 10rem;
     z-index: 1;
     padding-top: .4rem;
