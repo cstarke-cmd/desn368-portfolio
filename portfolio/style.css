@@ -37,7 +37,8 @@
     margin-top: 3px;
     display: block;
     justify-content: center;
-    outline: 3px solid var(--hdr) 0 0 424 0;
+    border: 3px solid var(--hdr);
+    border-bottom-right-radius: 424px;
     padding-left: 0px;
     padding-right: 0px;
     margin-left: 14px;
