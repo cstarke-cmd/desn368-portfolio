@@ -54,6 +54,7 @@ h1 {
     text-align: center;
  }
 h2 {
+    padding-top: .5rem;
     margin-top: 0;
     line-height: .69;
     color: var(--bg);
