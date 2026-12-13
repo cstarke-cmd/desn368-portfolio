@@ -40,7 +40,7 @@
 }
 h1 {
     display: flex;
-    flex-shrink: 0;
+    flex-shrink: 1;
     display: inline-block;
     white-space: nowrap;
     margin-top: 0;
