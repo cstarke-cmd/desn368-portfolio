@@ -101,7 +101,10 @@ body {
     background: var(--bg);
     color: var(--body);
 }
-
+#text {
+    width: 949px;
+    height: 602px;
+}
 .sidebar ul {
   list-style: none;
 }
