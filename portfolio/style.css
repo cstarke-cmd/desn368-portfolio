@@ -135,7 +135,7 @@ body {
   border-bottom-left-radius: 7px;
   background-image: url('svg/faceoff.svg');
   background-repeat: no-repeat;
-  background-position: center right 15px;
+  background-position: center right 30px;
 }
 .chapter:hover {
   color: var(--elmt);
