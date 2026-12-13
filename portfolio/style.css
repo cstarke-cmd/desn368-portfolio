@@ -58,7 +58,7 @@ h1 {
  }
 h2 {
     position: absolute;
-    overflow: hidden;
+    overflow-x: hidden;
     display: flex;
     justify-content: center;
     width: 100%;
