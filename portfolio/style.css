@@ -97,7 +97,7 @@ body {
     font-size: 20px;
     margin: 0;
     padding: 0;
-    background: var(--bg);
+    background: linear-gradient(to right, var(--bg) 80%, var(--elmt) 93%);
     color: var(--body);
 }
 .text {
