@@ -109,6 +109,7 @@ body {
     align-items: flex-end;
     border: 3px solid var(--hdr);
     border-bottom-right-radius: 424px;
+    background: linear-gradient(to right, var(--bg) 54%, var(--elmt) 82%);
 }
 
 .text h2 {
