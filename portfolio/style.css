@@ -164,7 +164,7 @@ h3 {
   top: 0px;
   padding-top: 24px;
   padding-left: 30px;
-  margin-right: 37px;
+  margin-right: 45px;
   width: 240px;
   align-self: flex-start;
   flex-shrink: 0;
@@ -228,5 +228,4 @@ h3 {
     display: flex;
     flex: 0;
     width: 100%;
-    outline: 3px solid blue;
 }
