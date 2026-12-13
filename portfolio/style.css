@@ -158,7 +158,7 @@ h3 {
 }
 .sidebar {
   position: sticky;
-  top: 3px;
+  top: 0px;
   padding-top: 24px;
   padding-left: 30px;
   padding-right: 15px;
