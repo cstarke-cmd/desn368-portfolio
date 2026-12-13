@@ -151,7 +151,7 @@ h3 {
     border: 3px solid var(--hdr);
     border-bottom-right-radius: 7px;
 }
-.subsecl gif, .subsecs gif, {
+.subsecl img, .subsecs img {
     position: absolute;
     bottom: 0%;
     left: 0%;
