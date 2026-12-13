@@ -105,7 +105,7 @@ body {
     width: 949px;
     height: 602px;
     display: block;
-    justify-content: flex-end;
+    align-items: flex-end;
     border: 3px solid var(--hdr);
     border-bottom-right-radius: 424px;
 }
