@@ -17,6 +17,10 @@
     height: 100vh;
     background: linear-gradient(var(--bg), var(--elmt));
 }
+#hero img {
+    max-width: 291px;
+    max-height: auto;
+}
 
 body {
     background: var(--bg);
