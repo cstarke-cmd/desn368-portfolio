@@ -41,7 +41,7 @@
     margin-right: 14px;
 }
 h1 {
-    position: absolute;
+    position: relative;
     z-index: 2;
     text-align: center;
     display: flex;
