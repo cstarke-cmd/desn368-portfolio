@@ -36,6 +36,7 @@
 #header {
     display: block;
     outline: 3px solid var(--hdr);
+    width: 100%;
     margin-left: 14px;
     margin-right: 14px;
 }
