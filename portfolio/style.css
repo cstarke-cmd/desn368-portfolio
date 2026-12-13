@@ -151,11 +151,12 @@ h3 {
     border: 3px solid var(--hdr);
     border-bottom-right-radius: 7px;
 }
-.subsecl img, .subsecs img {
+.subsecl img, video, .subsecs img {
     position: absolute;
     bottom: 0%;
     left: 0%;
 }
+
 .subsecl{
     
     width: 698px;
