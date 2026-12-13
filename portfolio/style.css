@@ -130,6 +130,12 @@ body {
     margin-top: 3px;
 }
 
+h3 {
+    font-family: 'Tinos', sans-serif;
+    font-size: 1rem;
+    background: var(--hdr);
+    color: var(--bg);
+}
 .subsecl, .subsecs {
     margin-top: 1rem;
 }
