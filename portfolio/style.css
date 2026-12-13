@@ -216,6 +216,7 @@ h3 {
   color: var(--elmt);
 }
 .content {
+    display: flex;
     justify-content: flex-end;
 }
 .container {
