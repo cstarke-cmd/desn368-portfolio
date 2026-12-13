@@ -101,7 +101,7 @@ body {
     color: var(--body);
 }
 .text {
-    margin-right: -30px;
+    
     width: 949px;
     height: 602px;
     margin-top: 1.5rem;
@@ -223,6 +223,5 @@ h3 {
 .container {
     display: flex;
     flex: 0;
-    padding-right: 15px;
     width: 100%;
 }
