@@ -80,13 +80,15 @@ h2 {
     font-family: 'Krona One', sans-serif;
     font-size: 4.5rem;
 }
-
-#porttxt {
+#portbg {
     margin-top: -1rem;
     background: url('images/portpic.png') no-repeat;
     background-size: 100%;
     background-position: center;
     height: 440px;
+}
+#porttxt {
+    
 }
 
 body {
