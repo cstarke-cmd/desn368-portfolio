@@ -148,7 +148,7 @@ body {
 }
 
 .chapter { 
-    
+  font-family: 'Krona One', sans-serif;
   position: relative;
   margin-bottom: 7px;
   scroll-target-group: auto;
