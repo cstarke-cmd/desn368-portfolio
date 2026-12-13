@@ -17,8 +17,8 @@
     flex-direction: row;
     gap: 14px;
     margin-top: -14px;
-    margin-left: -14px;
-    margin-right: -14px;
+    padding-left: 14px;
+    padding-right: 14px;
     justify-content: space-evenly;
     align-items: center;
     height: 100vh;
