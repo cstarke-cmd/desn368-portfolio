@@ -221,6 +221,7 @@ h3 {
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
+    outline: 3px solid var(--hdr);
 }
 .container {
     display: flex;
