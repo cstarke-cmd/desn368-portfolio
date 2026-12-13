@@ -34,6 +34,7 @@
     max-height: auto;
 }
 #header {
+    display: flex;
     display: block;
     align-items: center;
     outline: 3px solid var(--hdr);
