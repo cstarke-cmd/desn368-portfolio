@@ -62,7 +62,7 @@ h1 {
  }
 h2 {
     position: absolute;
-    justify-content: center;
+    align-content: center;
     display: flex;
     margin-top: 10rem;
     z-index: 1;
