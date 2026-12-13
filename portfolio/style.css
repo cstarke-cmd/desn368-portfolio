@@ -45,6 +45,7 @@
 }
 h1 {
     position: relative;
+    justify-content: center;
     z-index: 2;
     text-align: center;
     display: flex;
