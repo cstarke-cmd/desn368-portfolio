@@ -175,9 +175,9 @@ h3 {
 .chapter { 
   font-family: 'Krona One', sans-serif;
   position: relative;
-  margin-bottom: 7px;
+  margin-bottom: 20px;
   scroll-target-group: auto;
-  width: 270px;
+  width: 240px;
   height: 70px;
   font-size: 1rem;
   color: transparent;
