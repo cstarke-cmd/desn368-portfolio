@@ -35,8 +35,8 @@
 }
 #header {
     outline: 3px solid var(--hdr);
-    margin-left: 0px;
-    margin-right: 0px;
+    margin-left: 14px;
+    margin-right: 14px;
 }
 h1 {
     display: flex;
