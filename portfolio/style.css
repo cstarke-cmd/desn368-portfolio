@@ -108,8 +108,8 @@ body {
 
 .sidebar {
   position: sticky;
-  top: 3px;
-  padding-top: 8px;
+  top: 30px;
+  padding-top: 30px;
   padding-left: 30px;
   padding-right: 15px;
   width: 270px;
