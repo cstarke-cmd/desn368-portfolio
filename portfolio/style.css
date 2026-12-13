@@ -90,7 +90,6 @@ h1 {
 #porttxt {
     padding-top: 3.5rem;
     padding-left: 30px;
-    
 }
 
 body {
@@ -104,6 +103,7 @@ body {
 .text {
     width: 949px;
     height: 602px;
+    margin-top: 1.5rem;
     display: block;
     align-items: flex-end;
     border: 3px solid var(--hdr);
