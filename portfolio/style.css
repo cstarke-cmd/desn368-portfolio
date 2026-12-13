@@ -158,8 +158,8 @@ h3 {
 }
 .sidebar {
   position: sticky;
-  top: 30px;
-  padding-top: 30px;
+  top: 15px;
+  padding-top: 15px;
   padding-left: 30px;
   padding-right: 15px;
   width: 270px;
@@ -218,5 +218,5 @@ h3 {
 .container {
     display: flex;
     flex: 0;
-    padding-right: -15px;
+    padding-right: 15px;
 }
