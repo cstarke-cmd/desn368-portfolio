@@ -158,10 +158,11 @@ h3 {
 }
 .subsecl p {
     width: 414px;
+    display: block;
     position: absolute;
     padding-left: 277px;
     bottom: 0%;
-    left: 0%;
+    
 }
 .subsecs p {
     width: 251px;
