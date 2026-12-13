@@ -12,7 +12,7 @@
     flex-wrap: nowrap;
     flex-direction: row;
     gap: 28px;
-    padding: 28px;
+    margin-top: -28px;
     justify-content: space-evenly;
     align-items: center;
     height: 100vh;
