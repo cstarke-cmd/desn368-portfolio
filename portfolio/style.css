@@ -12,7 +12,7 @@
     flex-wrap: nowrap;
     flex-direction: column;
     gap: 28px;
-    justify-content: center;
+    justify-content: space-evenly;
     align-items: center;
     height: 100vh;
     background: linear-gradient(var(--bg), var(--elmt));
