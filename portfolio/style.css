@@ -39,7 +39,7 @@
     margin-right: 14px;
 }
 h1 {
-    align-text: center;
+    align-items: center;
     display: flex;
     flex-shrink: 1;
     white-space: nowrap;
