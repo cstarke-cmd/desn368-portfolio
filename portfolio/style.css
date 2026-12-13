@@ -113,7 +113,7 @@ body {
 
 .text h2 {
     position: relative;
-    left: 50%;
+    left: 50% global;
     transform: translateX(-50%);
     flex-wrap: nowrap;
     justify-content: center;
