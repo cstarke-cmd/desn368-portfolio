@@ -50,6 +50,8 @@ h1 {
     position: relative;
     justify-content: center;
     z-index: 2;
+    left: 50%;
+    transform: translateX(-50%);
     text-align: center;
     display: flex;
     flex-shrink: 0;
