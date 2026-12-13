@@ -217,15 +217,15 @@ h3 {
   text-decoration: none;
   color: var(--elmt);
 }
-.content {
+#content {
     display: flex;
-    
+    flex-direction: row;
+    justify-content: flex-end;
+    outline: 3px solid var(--hdr);
 }
 .container {
     display: flex;
     flex: 0;
     width: 100%;
-    flex-direction: row;
-    justify-content: flex-end;
-    outline: 3px solid var(--hdr);
+    
 }
