@@ -62,8 +62,6 @@ h2 {
     position: absolute;
     justify-content: center;
     display: flex;
-    justify-content: center;
-    width: fit-content
     margin-top: 10rem;
     z-index: 1;
     padding-top: .4rem;
