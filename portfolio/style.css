@@ -164,6 +164,13 @@ h3 {
     bottom: 0%;
     left: 0%;
 }
+.subsecs p {
+    width: 251px;
+    display: block;
+    position: absolute;
+    bottom: 0%;
+    left: 0%;
+}
 .subsecl{
     
     width: 698px;
