@@ -152,7 +152,8 @@ h3 {
     border-bottom-right-radius: 7px;
 }
 .subsecl, .subsecs img {
-    
+    position: absolute;
+    bottom: 0%;
 }
 .subsecl{
     
