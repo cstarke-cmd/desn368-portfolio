@@ -128,9 +128,11 @@ body {
     font-family: 'Krona One', sans-serif;
     font-size: 4.5rem;
     margin-top: 3px;
-    
 }
 
+.subsecl, .subsecs {
+    margin-top: 1rem;
+}
 .sidebar ul {
   list-style: none;
 }
