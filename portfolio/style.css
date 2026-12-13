@@ -15,7 +15,7 @@
     justify-content: space-evenly;
     align-items: center;
     height: 100vh;
-    background: linear-gradient(var(--elmt), var(--bg));
+    background: linear-gradient(var(--elmt) 78%, var(--bg)) 100%;
 }
 #hero img {
     max-width: 291px;
