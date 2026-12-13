@@ -133,7 +133,7 @@ body {
 h3 {
     font-family: 'Tinos', sans-serif;
     font-size: 1rem;
-    margin-top: -.2rem;
+    margin-top: -.1rem;
     background: var(--hdr);
     color: var(--bg);
 }
