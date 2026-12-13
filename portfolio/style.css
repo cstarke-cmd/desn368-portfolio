@@ -44,11 +44,7 @@
     margin-right: 14px;
    
 }
-#porttxt {
-    background: url('images/portpic.png') no-repeat;
-    background-size: cover;
-    background-position: center;
-}
+
 h1 {
     position: relative;
     justify-content: center;
@@ -84,6 +80,15 @@ h2 {
     font-family: 'Krona One', sans-serif;
     font-size: 4.5rem;
 }
+
+#porttxt {
+    padding-top: 0px;
+    background: url('images/portpic.png') no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+
 body {
     font-family: 'Cute Font', sans-serif;
     font-size: 16px;
