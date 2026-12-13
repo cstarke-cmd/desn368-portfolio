@@ -62,6 +62,8 @@ h1 {
  }
 h2 {
     position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
     align-content: center;
     display: flex;
     margin-top: 10rem;
