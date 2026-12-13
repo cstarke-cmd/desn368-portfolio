@@ -34,11 +34,15 @@
     max-height: auto;
 }
 #header {
+    display: flex;
+    position: relative;
     outline: 3px solid var(--hdr);
     margin-left: 14px;
     margin-right: 14px;
 }
 h1 {
+    position: absolute;
+    z-index: 2;
     text-align: center;
     display: flex;
     flex-shrink: 1;
@@ -54,6 +58,7 @@ h1 {
     text-align: center;
  }
 h2 {
+    z-index: 1;
     padding-top: .4rem;
     margin-top: 0;
     line-height: .69;
