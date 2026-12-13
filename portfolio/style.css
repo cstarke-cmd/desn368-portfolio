@@ -58,9 +58,8 @@ h1 {
  }
 h2 {
     position: absolute;
-    text-align: center;
-    margin-left: 0;
-    margin-right: 0;
+    display: flex;
+    justify-content: center;
     margin-top: 10rem;
     z-index: 1;
     padding-top: .4rem;
