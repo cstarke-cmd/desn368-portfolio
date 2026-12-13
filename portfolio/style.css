@@ -220,4 +220,5 @@ h3 {
     display: flex;
     flex: 0;
     padding-right: 15px;
+    width: 100%;
 }
