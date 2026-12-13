@@ -49,7 +49,7 @@ h1 {
     z-index: 2;
     text-align: center;
     display: flex;
-    flex-shrink: 1;
+    flex-shrink: 0;
     white-space: nowrap;
     word-spacing: -1rem;
     margin: 0;
@@ -63,6 +63,7 @@ h1 {
  }
 h2 {
     position: absolute;
+    justify-content: center;
     background-clip: content-box;
     display: flex;
     justify-content: center;
