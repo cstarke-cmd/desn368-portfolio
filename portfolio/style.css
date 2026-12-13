@@ -101,12 +101,12 @@ body {
     background: var(--bg);
     color: var(--body);
 }
-#text {
+.text {
     width: 949px;
     height: 602px;
 }
 
-#text h2 {
+.text h2 {
     position: relative;
     left: 50%;
     transform: translateX(-50%);
@@ -129,10 +129,10 @@ body {
     border: 3px solid var(--hdr);
     border-bottom-right-radius: 424px;
 }
+
 .sidebar ul {
   list-style: none;
 }
-
 .sidebar {
   position: sticky;
   top: 30px;
@@ -146,7 +146,6 @@ body {
   background-color: transparent;
   justify-content: space-between;
 }
-
 .chapter { 
   font-family: 'Krona One', sans-serif;
   position: relative;
