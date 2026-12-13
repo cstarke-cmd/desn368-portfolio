@@ -37,8 +37,8 @@
     display: block;
     justify-content: center;
     outline: 3px solid var(--hdr);
-    padding-left: 14px;
-    padding-right: 14px;
+    padding-left: -14px;
+    padding-right: -14px;
     
 }
 h1 {
