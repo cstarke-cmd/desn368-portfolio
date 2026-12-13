@@ -159,6 +159,8 @@ h3 {
 .subsecl p {
     width: 414px;
     display: block;
+    position: absolute;
+    
     bottom: 0%;
     left: 0%;
 }
