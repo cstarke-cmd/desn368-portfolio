@@ -138,6 +138,17 @@ h3 {
 }
 .subsecl, .subsecs {
     margin-top: 1rem;
+    height: 176px;
+    border: 3px solid var(--hdr);
+    border-bottom-right-radius: 7px;
+}
+.subsecl{
+    
+    width: 698px;
+}
+.subsecs {
+    
+    width: 534px;
 }
 .sidebar ul {
   list-style: none;
