@@ -105,7 +105,6 @@ body {
     width: 949px;
     height: 602px;
     margin-top: 1.5rem;
-    margin-right: -15px;
     display: block;
     align-items: flex-end;
     border: 3px solid var(--hdr);
@@ -165,7 +164,7 @@ h3 {
   top: 0px;
   padding-top: 24px;
   padding-left: 30px;
-  padding-right: 0px;
+  margin-right: 15px;
   width: 270px;
   align-self: flex-start;
   flex-shrink: 0;
