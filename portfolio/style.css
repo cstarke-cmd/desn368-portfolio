@@ -40,7 +40,6 @@
     margin-right: 14px;
 }
 h1 {
-    position: relative;
     z-index: 2;
     text-align: center;
     display: flex;
@@ -57,7 +56,6 @@ h1 {
     text-align: center;
  }
 h2 {
-    position: absolute;
     z-index: 1;
     padding-top: .4rem;
     margin-top: 0;
