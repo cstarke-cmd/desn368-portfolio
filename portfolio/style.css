@@ -35,7 +35,6 @@
 }
 #header {
     display: flex;
-    position: relative;
     outline: 3px solid var(--hdr);
     margin-left: 14px;
     margin-right: 14px;
@@ -58,7 +57,7 @@ h1 {
     text-align: center;
  }
 h2 {
-    position: relative;
+    position: absolute;
     z-index: 1;
     padding-top: .4rem;
     margin-top: 0;
