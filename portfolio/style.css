@@ -219,7 +219,7 @@ h3 {
 }
 .content {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     justify-content: flex-end;
     outline: 3px solid var(--hdr);
 }
