@@ -66,10 +66,10 @@ h2 {
     transform: translateX(-50%);
     flex-wrap: nowrap;
     align-content: center;
+    width: 100%;
     width: max-content;
     display: flex;
     margin-top: 10rem;
-    width: max-content;
     z-index: 1;
     padding-top: .4rem;
     margin-top: 0;
