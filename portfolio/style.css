@@ -135,7 +135,7 @@ h3 {
     font-size: 1rem;
     line-height: .5;
     padding-top: .5;
-    margin-top: 0;
+    margin-top: .5;
     margin-bottom: 0;
     background: var(--hdr);
     color: var(--bg);
