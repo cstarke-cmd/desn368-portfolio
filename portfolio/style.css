@@ -42,7 +42,7 @@ h1 {
     display: flex;
     flex-shrink: 1;
     white-space: nowrap;
-    word-spacing: 0;
+    word-spacing: 0rem;
     margin-top: 0;
     margin-bottom: 0;
     line-height: .69;
