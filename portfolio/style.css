@@ -160,17 +160,15 @@ h3 {
     width: 414px;
     display: block;
     position: absolute;
-    padding-left: 277px;
     bottom: 0%;
-    
+    left: 277px;
 }
 .subsecs p {
     width: 251px;
     display: block;
     position: absolute;
-    padding-left: 277px;
     bottom: 0%;
-    left: 0%;
+    left: 277px;
 }
 .subsecl{
     
@@ -226,12 +224,7 @@ h3 {
   background-repeat: no-repeat;
   background-position: center right 15px;
 }
-.chapter: target-current {
-  color: var(--elmt);
-  border: 3px solid var(--hdr);
-  border-radius: 7px; transparent;
-  background-color: var(--elmt);
-}
+
 .chapter a::after{
   content: "";
   position: absolute;
