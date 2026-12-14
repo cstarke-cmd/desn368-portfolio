@@ -248,7 +248,7 @@ padding-right: 17rem;
   color: var(--elmt);
 }
 input, textarea {
-    max-width: 32rem;
+    width: 25rem;
     padding: 0.75rem;
     
 }
