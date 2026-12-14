@@ -246,6 +246,68 @@ padding-right: 17rem;
   text-decoration: none;
   color: var(--elmt);
 }
+input, textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid var(--txt);
+    border-radius: 5px;
+    /*
+    background: white;
+    color: var(--text);
+    */
+}
+
+input:focus-visible, textarea:focus-visible, button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+}
+
+label{
+    display: block;
+    margin-bottom: 0.25rem;
+}
+input {
+    font-family: handjet, system-ui;
+    font-weight: 500;
+    font-style: normal;
+    color: var(--txtarea);
+    background: linear-gradient(to top, var(--accent) 60%, var(--txtarea) 100%);
+}
+
+textarea {
+    font-family: handjet, system-ui;
+    font-weight: 500;
+    font-style: normal;
+    color: var(--txtarea);
+    background: linear-gradient(to top, var(--accent) 90%, var(--txtarea) 100%);
+}
+
+textarea:-webkit-autofill,
+input,
+input:focus,
+input:valid,
+textarea,
+textarea:focus,
+select,
+select:focus {
+  background: linear-gradient(to top, var(--accent) 90%, var(--txtarea) 100%);
+  /*could this just be inherited? too?*/
+}
+
+button {
+  position: absolute;
+    font: inherit;
+    color: var(--bg);
+    background: var(--body);
+    border: 2px solid var(--txt);
+    border-radius: 5px;
+    margin-top: -.5rem;
+}
+button:hover {
+    color: var(--bg);
+    background: var(--txt);
+} 
+
 #content {
     display: flex;
     flex-direction: column;
