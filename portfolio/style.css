@@ -275,7 +275,7 @@ textarea {
     font-family: handjet, system-ui;
     font-weight: 500;
     font-style: normal;
-    color: var(--txtarea);
+    color: var(--inpt);
     background: linear-gradient(to top, var(--inbg) 90%, var(--inpt) 100%);
 }
 button {
