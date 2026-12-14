@@ -250,11 +250,11 @@ padding-right: 17rem;
 input, textarea {
     width: 25rem;
     padding: 0.75rem;
-    
+    outline: 3px solid var(--bg);
 }
 
 input:focus-visible, textarea:focus-visible, button:focus-visible {
-    outline: 3px solid var(--hdr);
+    outline: 3px solid var(--bg);
     outline-offset: 2px;
 }
 
@@ -277,25 +277,14 @@ textarea {
     color: var(--txtarea);
     background: linear-gradient(to top, var(--inbg) 90%, var(--inpt) 100%);
 }
-
-textarea:-webkit-autofill,
-input,
-input:focus,
-input:valid,
-textarea,
-textarea:focus,
-select,
-select:focus {
-  background: linear-gradient(to top, var(--inbg) 90%, var(--inpt) 100%);
-  /*could this just be inherited? too?*/
-}
-
 button {
-  position: absolute;
+    position: absolute;
     font: inherit;
     color: var(--bg);
     background: var(--hdr);
     margin-top: -.5rem;
+    border: 3px solid var(--bg);
+    border-radius: 5px;
 }
 button:hover {
     color: var(--hdr);
