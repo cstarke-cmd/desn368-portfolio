@@ -117,7 +117,7 @@ body {
     background: var(--bg);
     background-image: url('svg/facebg.svg');
     background-repeat: no-repeat;
-    background-position: bottom -35px  right -60px;
+    background-position: bottom -30px  right -30px;
 }
 .text h2 {
     position: relative;
