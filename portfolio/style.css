@@ -124,6 +124,7 @@ body {
     padding-right: 15rem;
     padding-bottom: .2rem;
     margin-right: 20rem;
+    background-color: linear-gradient(to right, var(--hdr) 64%, var(--elmt) 76%);
 }
 .text h2 {
     position: relative;
