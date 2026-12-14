@@ -140,11 +140,16 @@ h3 {
     text-align: center;
     line-height: .62rem;
     padding-top: .5rem;
-    padding-right: 26rem;
     margin-top: 0;
     margin-bottom: 0;
     background: var(--hdr);
     color: var(--bg);
+}
+.subsecl h3 {
+padding-right: 26rem;
+}
+.subsecs h3 {
+padding-right: 24rem;
 }
 .subsecl, .subsecs {
     position: relative;
