@@ -250,12 +250,13 @@ padding-right: 17rem;
 input, textarea {
     width: 25rem;
     padding: 0.75rem;
-    outline: 3px solid var(--bg);
+    border: 3px solid var(--bg);
+    border-radius: 7px;
 }
 
 input:focus-visible, textarea:focus-visible, button:focus-visible {
-    outline: 3px solid var(--bg);
-    outline-offset: 2px;
+    border: 3px solid var(--bg);
+    border-radius: 7px;
 }
 
 label{
@@ -266,7 +267,7 @@ input {
     font-family: handjet, system-ui;
     font-weight: 500;
     font-style: normal;
-    color: var(--inbg);
+    color: var(--inpt);
     background: linear-gradient(to top, var(--inbg) 60%, var(--inpt) 100%);
 }
 
@@ -284,13 +285,13 @@ button {
     background: var(--hdr);
     margin-top: -.5rem;
     border: 3px solid var(--bg);
-    border-radius: 5px;
+    border-radius: 7px;
 }
 button:hover {
     color: var(--hdr);
     background: transparent;
     border: 3px solid var(--hdr);
-    border-radius: 5px;
+    border-radius: 7px;
 } 
 
 #content {
