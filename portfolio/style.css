@@ -123,6 +123,7 @@ body {
     display: flex;
     z-index: 1;
     padding-top: 0rem;
+    text-align: center;
     margin-top: 0;
     margin-bottom: 0;
     line-height: .69;
