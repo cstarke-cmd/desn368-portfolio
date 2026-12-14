@@ -141,6 +141,7 @@ h3 {
     line-height: .62rem;
     padding-top: .5rem;
     padding-right: 10rem;
+    padding-left: -10rem;
     margin-top: 0;
     margin-bottom: 0;
     background: var(--hdr);
