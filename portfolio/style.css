@@ -233,7 +233,6 @@ padding-right: 17rem;
   background-repeat: no-repeat;
   background-position: center right 15px;
 }
-
 .chapter a::after{
   content: "";
   position: absolute;
@@ -246,6 +245,10 @@ padding-right: 17rem;
 .chapter a:hover {
   text-decoration: none;
   color: var(--elmt);
+}
+
+form {
+    padding-left: 30px;
 }
 input, textarea {
     width: 25rem;
