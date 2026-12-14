@@ -4,6 +4,7 @@
 --hdr: #12F10E;
 --elmt: #F10E8B;
 --inpt: #076006;
+--inbg: #71F76E;
 --body: #FFFFFF;
 }
 
@@ -249,16 +250,12 @@ padding-right: 17rem;
 input, textarea {
     width: 100%;
     padding: 0.75rem;
-    border: 2px solid var(--txt);
-    border-radius: 5px;
-    /*
-    background: white;
-    color: var(--text);
-    */
+    border: 3px solid var(--hdr);
+    border-radius: 3px;
 }
 
 input:focus-visible, textarea:focus-visible, button:focus-visible {
-    outline: 3px solid var(--accent);
+    outline: 3px solid var(--hdr);
     outline-offset: 2px;
 }
 
@@ -270,8 +267,8 @@ input {
     font-family: handjet, system-ui;
     font-weight: 500;
     font-style: normal;
-    color: var(--txtarea);
-    background: linear-gradient(to top, var(--accent) 60%, var(--txtarea) 100%);
+    color: var(--inbg);
+    background: linear-gradient(to top, var(--inbg) 60%, var(--inpt) 100%);
 }
 
 textarea {
@@ -279,7 +276,7 @@ textarea {
     font-weight: 500;
     font-style: normal;
     color: var(--txtarea);
-    background: linear-gradient(to top, var(--accent) 90%, var(--txtarea) 100%);
+    background: linear-gradient(to top, var(--inbg) 90%, var(--inpt) 100%);
 }
 
 textarea:-webkit-autofill,
@@ -290,7 +287,7 @@ textarea,
 textarea:focus,
 select,
 select:focus {
-  background: linear-gradient(to top, var(--accent) 90%, var(--txtarea) 100%);
+  background: linear-gradient(to top, var(--inbg) 90%, var(--inpt) 100%);
   /*could this just be inherited? too?*/
 }
 
@@ -298,14 +295,14 @@ button {
   position: absolute;
     font: inherit;
     color: var(--bg);
-    background: var(--body);
-    border: 2px solid var(--txt);
-    border-radius: 5px;
+    background: var(--hdr);
     margin-top: -.5rem;
 }
 button:hover {
-    color: var(--bg);
-    background: var(--txt);
+    color: var(--hdr);
+    background: transparent;
+    border: 3px solid var(--hdr);
+    border-radius: 5px;
 } 
 
 #content {
