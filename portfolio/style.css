@@ -160,14 +160,14 @@ h3 {
     width: 414px;
     display: block;
     position: absolute;
-    bottom: 0px;
+    bottom: -1rem;
     left: 277px;
 }
 .subsecs p {
     width: 251px;
     display: block;
     position: absolute;
-    bottom: 0px;
+    bottom: -1rem;
     left: 277px;
 }
 .subsecl{
