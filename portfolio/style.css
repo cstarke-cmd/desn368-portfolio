@@ -113,7 +113,7 @@ body {
     border-bottom-right-radius: 424px;
     background: linear-gradient(to right, var(--bg) 54%, var(--elmt) 82%);
 }
-.text #ch3 {
+#ch3 .text {
     background: var(--bg);
 }
 .text h2 {
